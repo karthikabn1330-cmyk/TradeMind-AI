@@ -16,7 +16,7 @@ export default function StockDetail() {
 
   useEffect(() => {
     // Connect to Python Backend API for real-time yfinance analysis
-    fetch(`http://localhost:8000/analyze?symbol=${symbol}`)
+    fetch("https://trademind-backend-om1n.onrender.com/analyze?symbol=${symbol}")
       .then(res => {
         if (!res.ok) throw new Error("Backend could not analyze this symbol. Make sure the backend server is running on Port 8000.");
         return res.json();
